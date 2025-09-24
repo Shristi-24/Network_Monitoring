@@ -1,0 +1,9 @@
+{
+  "devices": ["8.8.8.8", "1.1.1.1"],
+  "check_interval": 5,
+  "email": {
+    "sender": "your_email@gmail.com",
+    "password": "your_app_password",
+    "receiver": "receiver_email@gmail.com"
+  }
+}
